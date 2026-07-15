@@ -6,7 +6,7 @@ from datetime import datetime
 
 # database configuration 
 
-engine = create_engine('postgresql+psycopg://postgres:blackflag139620@localhost:5432/Bug_Data', echo=False)
+engine = create_engine('postgresql+psycopg://postgres:YOUR_DATABASE_PASSWORD_HERE@localhost:5432/Bug_Data', echo=False)
 Base = declarative_base()
 
 class Bug(Base):

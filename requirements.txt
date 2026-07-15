@@ -1,0 +1,8 @@
+discord.py
+python-dotenv
+sqlalchemy
+psycopg[binary]
+groq
+playwright
+yagmail
+google-genai
